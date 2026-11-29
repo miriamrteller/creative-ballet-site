@@ -257,3 +257,10 @@ html[lang="he"] .hero h1 .h1-keywords { font-family: 'Noto Sans Hebrew', sans-se
 .mini-ballet .mini-same { margin: 10px 0 0; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: #7B3B6B; }
 .mini-ballet .mini-place { display: flex; flex-direction: column; align-items: center; }
 .mini-ballet .mini-place > p:last-child { margin-top: auto; padding-top: 8px; }
+
+/* Per-class buttons: enrol in this class / book its free trial (OpalSwift) */
+.class-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.class-btn { display: inline-block; padding: 9px 18px; border-radius: 999px; background: var(--plum, #6E3460); color: #fff; font-weight: 700; font-size: 0.92rem; text-decoration: none; border: 2px solid var(--plum, #6E3460); }
+.class-btn:hover, .class-btn:focus { background: var(--deep-plum, #4E2445); border-color: var(--deep-plum, #4E2445); color: #fff; }
+.class-btn-light { background: #fff; color: var(--plum, #6E3460); }
+.class-btn-light:hover, .class-btn-light:focus { background: #FBF3F7; color: var(--deep-plum, #4E2445); }
