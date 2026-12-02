@@ -28,4 +28,18 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://creativeballetacademy.com/he/workshops/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://creativeballetacademy.com/workshops/"/>
   </url>
+  <url>
+    <loc>https://creativeballetacademy.com/gan/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://creativeballetacademy.com/gan/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://creativeballetacademy.com/he/gan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://creativeballetacademy.com/gan/"/>
+  </url>
+  <url>
+    <loc>https://creativeballetacademy.com/he/gan/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://creativeballetacademy.com/gan/"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://creativeballetacademy.com/he/gan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://creativeballetacademy.com/gan/"/>
+  </url>
 </urlset>
